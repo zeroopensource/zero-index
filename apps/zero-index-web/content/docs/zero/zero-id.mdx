@@ -1,0 +1,30 @@
+---
+title: Zero ID
+description: Zero Index registered universally unique ID
+---
+
+import { ZeroIdDemo } from '@/components/zero-id-demo'
+
+Zero Index registered universally unique ID.
+
+<ZeroIdDemo />
+
+### Usage
+
+Install package
+
+```bash
+pnpm add @zeroopensource/zero-id
+pnpm add @zeroopensource/zero-id --filter <package-name>
+npm install @zeroopensource/zero-id
+npm install @zeroopensource/zero-id -w <workspace-name>
+yarn add @zeroopensource/zero-id
+yarn workspace <workspace-name> add @zeroopensource/zero-id
+```
+
+Import and use
+
+```js
+import { generateZeroId } from '@zeroopensource/zero-id'
+const id = generateZeroId()
+```

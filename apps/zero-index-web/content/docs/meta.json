@@ -1,0 +1,19 @@
+{
+  "title": "Framework",
+  "description": "The docs framework",
+  "icon": "Building",
+  "root": true,
+  "pages": [
+    "---General---",
+    "index",
+    "workspace",
+    "templates",
+    "requests",
+    "docs",
+    "---Components---",
+    "lib",
+    "patches",
+    "file",
+    "zero"
+  ]
+}

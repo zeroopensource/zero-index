@@ -1,0 +1,39 @@
+---
+title: Zero Logo
+description: Zero logo assets in various formats and sizes
+---
+
+import { ZeroLogo } from '@/components/ui/zero-logo'
+
+Zero logo assets in various formats and sizes.
+
+<ZeroLogo className='w-8 h-8' />
+
+### Usage
+
+Install package
+
+```bash
+pnpm dlx shadcn@latest add https://zerocn.zeroopensource.org/r/zero-logo.json
+```
+
+Install package ([workspace](/docs/workspace))
+
+```bash
+pnpm --filter=$WORKSPACE shadcn add https://zerocn.zeroopensource.org/r/zero-logo.json
+```
+
+Import and use
+
+```jsx
+import { ZeroLogo, ZeroLogoHover } from '@/components/ui/zero-logo'
+
+export default async function Page() {
+  return (
+    <div>
+      <ZeroLogo />
+      <ZeroLogoHover />
+    </div>
+  )
+}
+```
